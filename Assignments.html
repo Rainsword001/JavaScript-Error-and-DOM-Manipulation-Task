@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Tasks</title>
+</head>
+<body>
+    <!-- Modify the div element to include welcome to nigeria -->
+    <div id="myDiv">
+      <h1>WELCOME TO NIGERIA</h1>
+    </div>
+
+    <button id="myButton">Click me</button>
+
+    <script>
+        // Select Element
+        const myDiv = document.getElementById("myDiv");
+
+        // Replace the word Nigeria with Australia
+        
+        myDiv.textContent = myDiv.textContent.replace('NIGERIA', 'AUSTRALIA')
+    </script>
+</body>
+</html>
